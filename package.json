@@ -1,0 +1,38 @@
+{
+  "name": "opencode-litellm-monthly-spend",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GabrieleGhisleni/opencode-litellm-monthly-spend.git"
+  },
+  "type": "module",
+  "description": "Show month-to-date LiteLLM user spend in the OpenCode CLI",
+  "files": ["src/tui.tsx", "gui", "README.md", "LICENSE"],
+  "keywords": [
+    "opencode-plugin",
+    "litellm",
+    "spend"
+  ],
+  "exports": {
+    "./tui": "./src/tui.tsx",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "scripts": {
+    "check": "tsc --noEmit && tsc --noEmit -p gui/tsconfig.json && oxfmt --check src/tui.tsx gui/init.ts && oxlint src/tui.tsx gui/init.ts"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "typescript": "^7.1.2"
+  }
+}

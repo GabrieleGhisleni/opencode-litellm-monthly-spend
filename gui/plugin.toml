@@ -1,0 +1,11 @@
+id = "opencode-litellm-monthly-spend"
+name = "LiteLLM Monthly Spend"
+version = "0.1.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Spesa mensile LiteLLM nel pannello di OpenCode Desktop"
+capabilities = ["network", "secrets"]
+
+[[stores]]
+name = "gateway-origin"
+scope = "global"
